@@ -757,7 +757,7 @@ document.addEventListener('click',function(e){var t=e.target,b;
 document.addEventListener('input',function(e){if(e.target.id==='mtoins'){S.ins=e.target.value.trim();sum()}});
 document.addEventListener('change',function(e){if(e.target.id==='mtogrp')sum()});
 sum();})();
-</script><script>(function(){var v=document.querySelector('.hv'),h=document.getElementById('v-home');if(!v||!h)return;var started=false;if(window.innerWidth>820){v.src='media/hero.mp4'}else{v.poster='media/hero-poster-m.jpg';v.src='media/hero-mobile.mp4'}var hero=v.parentNode;function endFrame(){hero.classList.add('rest')}v.addEventListener('ended',endFrame);
+</script><script>(function(){var v=document.querySelector('.hv'),h=document.getElementById('v-home');if(!v||!h)return;var started=false;if(window.innerWidth>820){v.src='media/hero.mp4'}else{v.loop=true;v.poster='media/hero-poster-m.jpg';v.src='media/hero-mobile.mp4'}var hero=v.parentNode;function endFrame(){hero.classList.add('rest')}v.addEventListener('ended',endFrame);
 function go(){if(started||!h.classList.contains('on'))return;started=true;if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){hero.classList.add('rest');return}
 var p=v.play();if(p&&p.catch)p.catch(endFrame)}
 new MutationObserver(go).observe(h,{attributes:true,attributeFilter:['class']});go()})();</script>
