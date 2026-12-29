@@ -375,7 +375,7 @@ header nav a:hover,.sbar nav a:hover,.plink:hover,.scustom a:hover,.head>a:hover
 .who{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:6px}.who input:first-child{grid-column:1/-1}
 .mtosteps .pbtn{width:100%;margin-top:14px}
 .yp{position:sticky;top:24px;background:#f6f6f6;padding:26px}
-.yp h2{font-size:20px;margin-bottom:16px}.yp dl{display:grid;grid-template-columns:90px 1fr;gap:12px 0}.yp dt{color:#8a8a8a}.yp dd{color:#111}.yp dd.ph{color:#b0b0b0}
+.yp h2{font-size:20px;margin-bottom:16px}.yp dl{display:grid;grid-template-columns:108px 1fr;gap:12px 0}.yp dt{color:#8a8a8a}.yp dd{color:#111}.yp dd.emp{color:#b0b0b0}
 .facts{list-style:none;padding:0;margin:22px 0 14px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #dcdcdc;border-bottom:1px solid #dcdcdc}
 .facts li{padding:14px 4px;text-align:center}.facts b{display:block;font-family:'Libre Caslon Text','Times New Roman',serif;font-weight:400;font-size:19px}.facts span{font-size:12px;color:#8a8a8a}
 .ypf{font-size:13px;color:#6a6a6a;line-height:1.55}
@@ -703,7 +703,7 @@ if(location.hash.slice(2).split('/')[0]==='gallery')load();
 (function(){document.addEventListener('click',function(e){var v=e.target.closest('[data-yt]');if(!v)return;var d=document.createElement('div');d.className='vframe';d.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+v.dataset.yt+'?autoplay=1&rel=0" title="Enzo Bonafé making shoes" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';v.replaceWith(d)})})();
 (function(){var $=function(i){return document.getElementById(i)},D={"Inca": ["4340", "3993", "6127", "6120", "8177", "8230", "Bleu", "Black"], "Hidro (suede)": ["Walnut", "Canapa", "Volpe", "Jasper", "Tabacco", "Moka", "Marasco", "Tuareg", "Loden", "Shieffer", "Black"], "Scozia": ["6127", "6120", "8230", "8177", "Nero"], "Calf": ["Elise", "Etrusco", "Bolet", "Giamaica", "Meleze", "Yoko", "22721 (Green)", "6051 (Gray)", "Bleu", "Black"], "Peccary": ["Nero", "Testa di moro (Dark Brown)"], "Museum": ["New Gold", "Chestnut", "Bracken", "Dark Brown", "Pewter", "Claret", "Plum"], "Cordovan": ["Mahogany", "Brandy", "Whisky", "Col. 4", "Dark Cognac", "Col. 8"], "Lama": ["Sahara", "Reh", "Cola", "Ebano", "Bulgaro", "Foresta", "Clemantide", "Nero"]},S={sole:'',leather:'',color:'',lining:'',ins:''};
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function row(k,v,ph){return '<dt>'+k+'</dt><dd class="'+(v?'':'ph')+'">'+(v?esc(v):ph)+'</dd>'}
+function row(k,v,ph){return '<dt>'+k+'</dt><dd class="'+(v?'':'emp')+'">'+(v?esc(v):ph)+'</dd>'}
 function sum(){var g=$('mtogrp').checked;$('ypd').innerHTML=row('Sole',S.sole,'Choose a sole')+row('Leather',S.leather+(S.color?', '+S.color:''),'Choose a leather')+row('Lining',S.lining,'Standard')+row('Inscription',S.ins,'None')+row('Order',g?'Group of four, no surcharge':'Single pair, 20% surcharge','')}
 function on(sel,el){document.querySelectorAll(sel).forEach(function(x){x.classList.toggle('on',x===el)})}
 document.addEventListener('click',function(e){var t=e.target,b;
